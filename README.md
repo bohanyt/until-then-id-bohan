@@ -61,7 +61,9 @@ mana pun dengan kalimat seperti ini:
 > muncul pesan ini: *(tempel pesannya di sini)*. Tolong bantu aku langkah demi
 > langkah, aku awam soal komputer.
 
-Atau laporkan lewat tab **Issues** di halaman GitHub ini, sertakan pesan errornya.
+Atau laporkan lewat tab
+**[Issues](https://github.com/bohanyt/until-then-id-bohan/issues)**, sertakan
+pesan errornya.
 
 ### Game-ku tidak terinstal di drive C
 

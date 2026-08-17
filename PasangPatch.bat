@@ -120,7 +120,7 @@ if errorlevel 1 (
 for %%A in ("%PCK%") do set "NEWSIZE=%%~zA"
 > "%INFO%" echo version=%PATCH_VERSION%
 >> "%INFO%" echo patched_size=!NEWSIZE!
->> "%INFO%" echo sumber=https://github.com/
+>> "%INFO%" echo sumber=https://github.com/bohanyt/until-then-id-bohan
 
 echo.
 echo  ============================================================
