@@ -1,0 +1,119 @@
+{
+  "profiles": {
+    "justine": {
+      "name": "Justine",
+      "age": 21,
+      "bio": "LF: temen nonton gig buat mosh bareng",
+      "description": "[b]Pro dan kontra dating gua:[/b]\nPro: Gua jago fotoin lu.\nKontra: Selera musik gua selalu lebih bagus dari lu.\n\n[b]Musik yang gua dengerin:[/b] Store N’ Store, Never November, He’s Already Forty",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/justine 1.png",
+        "assets/pictures/rdvt/ch2sc1c/matchy/justine 2.png"
+      ]
+    },
+    "alexa": {
+      "name": "Alexa",
+      "age": 20,
+      "bio": "Akan berjuang buat lu sekeras gua berjuang buat hak-hak kita.",
+      "description": "[b]Yang paling gua syukuri...[/b] rakyat Filipina yang berjuang buat kebebasan kita dan terus berjuang setiap hari.",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/alexa.png"
+      ]
+    },
+    "secret": {
+      "name": "Secret",
+      "age": 23,
+      "bio": "tg: @avx1699",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/secret.png"
+      ]
+    },
+    "nicole": {
+      "name": "Nicole",
+      "age": 21,
+      "bio": "Kalau hidup itu pantai, ngapain jadi bitch?",
+      "description": "[b]Pantai atau gunung?[/b] Tebak aja.\n\n[b]Tiga permintaan?[/b] Matahari, pasir, dan laut.",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/nicole 1.png",
+        "assets/pictures/rdvt/ch2sc1c/matchy/nicole 2.png"
+      ]
+    },
+    "layla": {
+      "name": "Layla",
+      "age": 19,
+      "bio": "Ratu prom 2014. Lebih baik dari mantan lu.",
+      "description": "Swipe kiri dan itu kerugian lu. Follow gua @laylababy03\n\n[b]Kalau gua punya sejam ekstra sehari, gua bakal...[/b] jadi hater sejam lagi\n\n[b]Gua berharap lu...[/b] tau jangan beliin gua dinner murahan!",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc1c/matchy/layla.png"
+      ]
+    },
+    "harper": {
+      "name": "Harper",
+      "age": 19,
+      "bio": "gua overanalyze playlist lu",
+      "description": "[b]Kita bakalan cocok kalau...[/b] lu suka mint chocolate\n\n[b]Kalau gua punya sejuta dolar, gua bakal...[/b] buka burger joint konsep unik bareng lu (dua cowok sama ide gila)",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc2/matchy/harper.png"
+      ]
+    },
+    "kayeann": {
+      "name": "Kaye Ann",
+      "age": 23,
+      "bio": "you only live once",
+      "description": "[b]Gua berharap lu...[/b] akur sama temen-temen gua!",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc2/matchy/kaye ann.png"
+      ]
+    },
+    "luna": {
+      "name": "Luna",
+      "age": 20,
+      "bio": "british soccer - never spent",
+      "description": "[b]Kita bakalan cocok kalau...[/b] lu benci mint chocolate",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc2/matchy/luna.png"
+      ]
+    },
+    "jana": {
+      "name": "Jana",
+      "age": 24,
+      "bio": "Di sini buat waktu yang asik, bukan yang lama",
+      "description": "[b]Super power gua adalah...[/b] ngubah satu minuman jadi delapan 😜",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/jana 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/jana 2.png"
+      ]
+    },
+    "rain": {
+      "name": "Rain",
+      "age": 18,
+      "bio": "Nyari orang yang ga perlu gua gendong di LoM 3",
+      "description": "[b]Kalau gua punya sejuta dolar, gua bakal...[/b] bangun setup PC, VR, dan multi-console paling gila yang pernah ada\n\n[b]Obsesi gua sekarang...[/b] Season 2 Rapture",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/rain 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/rain 2.png"
+      ]
+    },
+    "sirena": {
+      "name": "Sirena",
+      "age": 20,
+      "bio": "Jangan swipe kanan kalau ego lu belom hancur 💖",
+      "description": "[b]Kita bakalan cocok kalau...[/b] lu setiap hari deket sama alam\n\n[b]Bakat tersembunyi gua...[/b] juara hula hoop",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/sirena 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/sirena 2.png"
+      ]
+    },
+    "des": {
+      "name": "Des",
+      "age": 19,
+      "liked": true,
+      "force_match": true,
+      "bio": "ikan malaikat ramah dari sebelah",
+      "description": "[b]Kita bakalan cocok kalau...[/b] lu orang yang andal dan bisa diandelin.\n\n[b]Gua berharap lu...[/b] jadi partner gua di hidup dan cinta.",
+      "pictures": [
+        "assets/pictures/rdvt/ch2sc3/matchy/des 1.png",
+        "assets/pictures/rdvt/ch2sc3/matchy/des 2.png"
+      ]
+    }
+  }
+}

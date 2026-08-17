@@ -1,0 +1,43 @@
+{
+  "4madf0dcdz": {
+    "name": "Unit Condo 1-KT di Manzanero",
+    "price": "₱ 20.000 / bulan",
+    "description": "❌ DILARANG HEWAN ❌\n1 kamar tidur\n1 KM\n",
+    "photos": [
+      "ui/screens/Web/Landimu/pictures/condo 1 bedroom.png",
+      "ui/screens/Web/Landimu/pictures/condo 1 living room.png",
+      "ui/screens/Web/Landimu/pictures/condo 1 toilet.png"
+    ],
+    "recommended": [
+      "fc5pct6nmnm",
+      "jl175x4k2sl"
+    ]
+  },
+  "fc5pct6nmnm": {
+    "name": "Condo 1 Kamar Tidur Cantik di Valino Global City (VGC)",
+    "price": "₱ 60.000 / bulan",
+    "description": "Liburan sempurna nungguin lu di The Enclave, VGC.\nChat kami sekarang buat detailnya!",
+    "photos": [
+      "ui/screens/Web/Landimu/pictures/condo 2 balcony.png",
+      "ui/screens/Web/Landimu/pictures/condo 2 dining.png",
+      "ui/screens/Web/Landimu/pictures/condo 2 living room.png"
+    ],
+    "recommended": [
+      "jl175x4k2sl",
+      "4madf0dcdz"
+    ]
+  },
+  "jl175x4k2sl": {
+    "name": "[BARU][RUSH] Unit condo @ Bonifacio",
+    "price": "₱ 10 / bulan",
+    "description": "HUBUNGI GUA BUAT DETAIL BULANAN 💰\nDM IS THE KEY 🔑🔑",
+    "photos": [
+      "ui/screens/Web/Landimu/pictures/condo 3 dining.png",
+      "ui/screens/Web/Landimu/pictures/condo 3 living.png"
+    ],
+    "recommended": [
+      "4madf0dcdz",
+      "fc5pct6nmnm"
+    ]
+  }
+}
