@@ -1,0 +1,11 @@
+# JANGAN pernah commit file game. Ini pengaman supaya file game 3.5 GB
+# tidak ikut ter-upload tanpa sengaja.
+*.pck
+UntilThen*.pck
+*.exe.bak
+
+# sampah OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp

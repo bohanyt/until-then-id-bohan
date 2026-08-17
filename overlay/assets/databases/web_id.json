@@ -1,0 +1,295 @@
+{
+  "doogle.com.ph": {
+    ".": {
+      "title": "",
+      "description": ""
+    }
+  },
+  "liamsontimes.com.ph": {
+    "2014": {
+      "11": {
+        "bangon-ekonomiya-8342": {
+          ".": {
+            "title": "Ekonomi dunia pulih seiring tumbuhnya aktivitas bisnis, kata UC DESA",
+            "description": "Ekonomi dunia mulai pulih setelah dampak bencana The Ruling, kata laporan Departemen Ekonomi dan Urusan Sosial United Countries (UC DESA) yang dirilis Senin, dengan merujuk indikator aktivitas bisnis pasca upaya rehabilitasi pemimpin dunia yang fokus pada lapangan kerja.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/9c527f057a3cc8c3392b6418ea9081df.png"
+          }
+        },
+        "feature-liamson-food-4498": {
+          ".": {
+            "title": "[Feature] Menggema rahasia terbaik Liamson",
+            "description": "Julukan sebagai ibu kota kuliner negara, Liamson City terkenal sebagai salah satu tempat terbaik di negeri ini untuk memuaskan lidah.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/6820d9bf733735ee8dd091b609eeda8d.png"
+          }
+        },
+        "film-star-manuel-tanga-9969": {
+          ".": {
+            "title": "Bintang film Manuel Sikatin maju calon presiden 2016",
+            "description": "Sepertinya belum ada yang lelah dengan aktor film laris yang memimpin negara.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/6b6808bc7f9bf41dabd414c34b102319.png"
+          }
+        },
+        "hospitals-near-full-cap-1326": {
+          ".": {
+            "title": "RS di NCR mendekati kapasitas penuh saat kasus The Ruling melonjak",
+            "description": "Lebih sepertiga rumah sakit di NCR mendekati kapasitas penuh seiring lonjakan korban The Ruling dari utara, dipicu pembukaan jalan tol yang baru direkonstruksi.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/8df1b4e52561d5ab57436aa2e4459555.png"
+          }
+        },
+        "lgbtq-youth-3744": {
+          ".": {
+            "title": "Pemuda LGBTQ+ bersuara melawan diskriminasi",
+            "description": "Inilah yang sorot pemimpin dan relawan muda Love For All dalam aksi terbaru mereka.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/95182f917598b220abf2aed220bffd0f.png"
+          }
+        },
+        "north-refuge-1226": {
+          ".": {
+            "title": "Lonjakan korban The Ruling cari perlindungan saat jalan tol direkonstruksi",
+            "description": "Setelah rekonstruksi jalan tol dan jalan utama, korban dari area gempa magnitudo 8,2 di Makarito kini berbondong-bondong ke ibu kota untuk perawatan kesehatan ekstensif.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/81e4418dbb5f85abf9799c2b93114ddc.png"
+          }
+        },
+        "opinion-electric-cars-an-3193": {
+          ".": {
+            "title": "[Opinion] Mobil listrik: Pergeseran yang absurd",
+            "description": "Studi menunjukkan kendaraan listrik (EV), meski bagus di banyak aspek, hampir tidak berdampak saat menghadapi pemanasan global.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/3fda37f885efd7a01b0fcc3753abbb63.png"
+          }
+        },
+        "pres-cojuangco-pangako-mamamo-1435": {
+          ".": {
+            "title": "Pres. Cojuangco janji lebih banyak proyek perumahan dan renovasi",
+            "description": "Tim tugas antarlembaga untuk pemulihan \"The Ruling\" menargetkan menyelesaikan semua proyek perumahan dan renovasi untuk para survivor pada kuartal pertama tahun depan, termasuk 15.000 ruang kelas dan satu proyek renovasi jembatan penyeberang senilai P20 juta, kata Pres. Fernando Cojuangco dalam wawancara.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/1d7dbae9c80d736fa2ac52571dd3c6e1.png"
+          }
+        },
+        "pres-cojuangco-weh-di-nga-1432": {
+          ".": {
+            "title": "Pres. Cojuangco: Evakuasi korban The Ruling berjalan lancar",
+            "description": "Kantor presiden merilis pernyataan tentang upaya pemerintah saat ini dalam menyediakan tempat tinggal baru dan aman bagi korban The Ruling serta kebutuhan kemanusiaan lainnya.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/aefeeda41a5556246ff85fb2a5ef2172.png"
+          }
+        },
+        "santos-mango-banana-6969": {
+          ".": {
+            "title": "Santos: Hibrida mangga-pisang diuji pada manusia",
+            "description": "Sekretaris Kesehatan Frankie Santos IX mengumumkan tahap pertama pengujian hibrida mangga-pisang pada manusia baru saja dimulai.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/1e6df771fc65945a51986c0342fafe2f.png"
+          }
+        },
+        "sec-director-venecia-2410": {
+          ".": {
+            "title": "Direktur SEC Venecia sampaikan tuntutan ke eksekutif pemerintah",
+            "description": "Satu tahun setelah pemansuhan BDAF, NCI terus membongkar lebih banyak politisi dan pengusaha yang terlibat skandal pork barrel BDAF.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/14325f8cc3e62f9e7738870cff1984c1.png"
+          }
+        },
+        "senator-faces-money-dukotz-2967": {
+          ".": {
+            "title": "Senator hadapi tuduhan pencucian uang di tengah skandal pork barrel",
+            "description": "Mahkamah Agung telah menuntut Sen. Alamano Mercado, yang diduga mendukung skandal pork barrel, dan empat stafnya atas dana publik yang diperoleh lewat skema suap dan penipuan di bawah BDAF.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/5684abf72bdca4fc128feded1a820b40.png"
+          }
+        },
+        "sinita-ni-chief-3874": {
+          ".": {
+            "title": "Kapolisi pertanyakan pembelian vaksin kemahalan",
+            "description": "Kapolisi Jenderal Somara Buendia pada Kamis mempertanyakan Sekretaris Kesehatan Dr. Frankie Santos soal pembelian 1 juta set kit vaksin seharga P2.500 per set, dibanding nilai pasar rata-rata sekitar P1.000.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/25e7adad65aad171f5142280ffd77a9b.png"
+          }
+        },
+        "the-ruling-victims-at-bayanan-7311": {
+          ".": {
+            "title": "Korban The Ruling di Bayanan kecam respons lambat terhadap krisis",
+            "description": "Di provinsi Bayanan, Central Luzon, sekitar 120 nelayan dan petani lokal berkumpul di depan kantor Crisis Response Office Unit setempat untuk menyuarakan kecaman terhadap respons yang sembrono dan lambat terhadap bencana.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/8922424340c5c07b60d1409d5583a638.png"
+          }
+        }
+      },
+      "12": {
+        ".": {
+          "title": "",
+          "description": ""
+        },
+        "forever-color-1224": {
+          ".": {
+            "title": "ForeverColor luncurkan koleksi bertema Natal",
+            "description": "Natal ini, pisahkan diri dari normies dan tetap on fleek dengan Festive Collection dari ForeverColor!",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/aa74e755972bf42202b3742172198045.png"
+          }
+        },
+        "greenlife-helps-evac-5432": {
+          ".": {
+            "title": "Greenlife bantu pusat evakuasi rayakan Natal",
+            "description": "Pusat evakuasi merayakan harapan dan cinta di masa sulit dengan bantuan donasi dan relawan dari Greenlife di Natal ini.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/75846ed2628dd6899d965785466a8592.png"
+          }
+        },
+        "kunwari-lang-yan-3220": {
+          ".": {
+            "title": "Pres. Cojuangco nikmati perayaan Natal sederhana bersama keluarga dekat",
+            "description": "Natal ini, Presiden Cojuangco tetap setia pada akar kampanyenya dan terhubung dengan rakyat jelata lewat makan malam sederhana bersama keluarga paling dekatnya.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/62fff65d90808141eab3657cd1452e4f.png"
+          }
+        },
+        "opinion-fake-news-3531": {
+          ".": {
+            "title": "[Opinion] Bahaya Berita Palsu",
+            "description": "Inilah kekuatan disinformasi. Inilah harga disinformasi.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/75c105594d71b1d1697eae56772e3c79.png"
+          }
+        }
+      },
+      "02": {
+        "timeline-the-ruling-1201": {
+          ".": {
+            "title": "Linimasa: The Ruling di Filipina",
+            "description": "Pada 12 Februari 2014, fenomena tak terjelaskan meletus di seluruh dunia ketika sejumlah bencana alam melanda berbagai bagian dunia secara bersamaan selama 6 jam.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/768989fbd3200fb96d1a6f88c8409f73.png"
+          }
+        }
+      },
+      "08": {
+        "timeline-bdaf-scam-7938": {
+          ".": {
+            "title": "Linimasa: Skandal pork barrel BDAF",
+            "description": "Linimasa skandal pork barrel BDAF.",
+            "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+            "display": "assets/media/9bd54a5d71e4b2bcd86ade503e03c9e5.png"
+          }
+        }
+      },
+      ".": {
+        "title": "",
+        "description": ""
+      }
+    },
+    "article": {
+      "eastern-visayas-2535": {
+        ".": {
+          "title": "Pemda di Eastern Visayas percepat rencana pemulihan banjir",
+          "description": "Pemerintah daerah mempercepat upaya dan bermitra dengan organisasi nirlaba serta relawan untuk membangun komunitas kecil tempat tinggal korban.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/9af59b0134d25f9cadd0cde60eba1bfd.png"
+        }
+      },
+      "vp-diosdado-2000": {
+        ".": {
+          "title": "Wakil Presiden Diosdado soal penggunaan dana rehabilitasi P69B: No comment",
+          "description": "Saat ditanya soal kemungkinan pengungkapan bagaimana dana rehabilitasi P69B digunakan dalam periode yang diduga satu minggu, Diosdado menjawab \"No comment.\"",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/edd66c24d426e2928daf30fed585fe05.png"
+        }
+      },
+      "vp-diosdado-2001": {
+        ".": {
+          "title": "Wakil Presiden Diosdado soal kekurangan layanan kesehatan di Central Luzon: No comment",
+          "description": "Saat ditanya soal kelangkaan layanan kesehatan yang terus meningkat di Central Luzon dan sebagian Visayas, Diosdado menjawab \"No comment.\"",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/b5ec6750787ac29c50b261200be656fa.png"
+        }
+      },
+      "vp-diosdado-2002": {
+        ".": {
+          "title": "Wakil Presiden Diosdado soal naiknya rating: Saya hanya melayani rakyat",
+          "description": "Asisten Sekretaris OVP Garci Gloria menyebut \"masalah kesehatan terkini\" sekitar wakil presiden, dan meyakinkan publik bahwa Wakil Presiden Diosdado sehat.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/3bb2f5eae30bc94ad3facbc6e468a640.png"
+        }
+      },
+      "world-economy-8343": {
+        ".": {
+          "title": "Ekonomi dunia belum tunjukkan tanda pemulihan, kata UC DESA",
+          "description": "Ekonomi dunia belum menunjukkan tanda pemulihan setelah dampak bencana The Ruling, kata laporan Departemen Ekonomi dan Urusan Sosial United Countries (UC DESA) yang dirilis Senin, dengan merujuk indikator aktivitas bisnis dan lapangan kerja global yang hampir stagnan sejak krisis Februari 2014.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/a21ef56e4cf88ec5870a3866ed593f84.png"
+        }
+      }
+    },
+    "news": {
+      "de-magiba-9127": {
+        ".": {
+          "title": "DE: Tiga dari empat bangunan sekolah perlu perbaikan",
+          "description": "Penilaian nasional mengungkap kebutuhan perbaikan yang mengkhawatirkan pada sekitar 75% bangunan sekolah di seluruh negeri, dari pendidikan dasar hingga tinggi.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/b9c15c5ea686ded06dbbda4e8c1a0be5.png"
+        }
+      },
+      "govt-evacuation-4090": {
+        ".": {
+          "title": "Evakuasi pegawai pemerintah di gedung tua sedang berlangsung",
+          "description": "Pegawai pemerintah yang bekerja di beberapa gedung pemerintah bersejarah, kebanyakan dibangun awal hingga pertengahan 1900-an, dievakuasi mulai hari ini mengikuti kekhawatiran meningkat soal keamanan struktural.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/d789cea777a1381b934bcd71a5463c49.png"
+        }
+      },
+      "train-shuts-down-9501": {
+        ".": {
+          "title": "KRT-3 tutup lagi, penumpang terpaksa jalan di rel",
+          "description": "Semua stasiun KRT-3 ditutup setelah insiden yang sedang diselidiki pejabat dan insinyur jalur transit cepat.",
+          "scene": "ui/screens/Web/TheLiamsonTimes/Article.tscn",
+          "display": "assets/media/367ce0f317184415f5beb96a64700b19.png"
+        }
+      }
+    }
+  },
+  "mindsalike.com.ph": {
+    ".": {
+      "title": "",
+      "description": ""
+    },
+    "ruling-hoax": {
+      ".": {
+        "title": "The Ruling adalah Tipuan",
+        "description": "Ga percaya? Ini faktanya.",
+        "scene": "ui/screens/Web/MindsAlike/Post.tscn",
+        "display": "assets/media/7454c80cb50e94ad682d24ea684b8864.png"
+      }
+    }
+  },
+  "landimu.com.ph": {
+    "properties": {
+      "fc5pct6nmnm": {
+        ".": {
+          "title": "Landimu",
+          "description": "Landimu",
+          "scene": "ui/screens/Web/Landimu/Listing.tscn"
+        }
+      },
+      "4madf0dcdz": {
+        ".": {
+          "title": "Landimu",
+          "description": "Landimu",
+          "scene": "ui/screens/Web/Landimu/Listing.tscn"
+        }
+      },
+      "jl175x4k2sl": {
+        ".": {
+          "title": "Landimu",
+          "description": "Landimu",
+          "scene": "ui/screens/Web/Landimu/Listing.tscn"
+        }
+      }
+    }
+  }
+}

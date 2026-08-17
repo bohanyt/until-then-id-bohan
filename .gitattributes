@@ -1,0 +1,10 @@
+# PENTING: jangan biarkan Git mengutak-atik isi file.
+#
+# File terjemahan (.inkb) itu biner. Kalau Git menganggapnya teks, dia akan
+# mengubah byte 0x0A jadi 0x0D0A saat clone di Windows -> file rusak dan game
+# bisa crash. Baris di bawah mematikan semua konversi otomatis.
+* -text
+
+# Kecuali file .bat, yang justru WAJIB pakai akhiran baris Windows (CRLF),
+# kalau tidak Command Prompt bisa salah membaca label dan goto.
+*.bat text eol=crlf
