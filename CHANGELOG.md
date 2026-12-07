@@ -15,8 +15,31 @@ masih terasa kaku dengan dialog yang lebih hidup, satu babak per rilis.
 | v1.0 | Semua bab sudah dihaluskan, sisa teks antarmuka beres |
 
 Rilis kecil di antaranya (v0.5.1 dan seterusnya) dipakai untuk perbaikan bug
-atau salah ketik. **Cara update: unduh rilis terbaru, jalankan `PasangPatch.bat`
+atau salah ketik. **Cara update: unduh rilis terbaru, jalankan pemasangnya
 lagi.** Tidak perlu menghapus versi lama, dan file asli game tetap aman.
+
+## v0.5.1 — 7 Desember 2026
+
+Perbaikan pemasang, plus pemasang baru. **Isi terjemahannya sama persis dengan v0.5**, jadi kalau
+v0.5 sudah terpasang di game-mu, tidak perlu memasang ulang.
+
+- **Perbaikan:** `PasangPatch.bat` v0.5 langsung tertutup tanpa memasang apa pun
+  kalau Steam terinstal di lokasi standar (`C:\Program Files (x86)\Steam`).
+  Maaf untuk yang sempat kena. Sekarang sudah jalan.
+- Folder game dicari otomatis di semua library Steam, di drive mana pun. Tidak
+  perlu lagi mengedit file `.bat`. Kalau tidak ketemu, pemasang menanyakan
+  alamat foldernya.
+- Pemasang memeriksa hasilnya dulu sebelum mengganti file game. Kalau hasilnya
+  tidak sesuai (misalnya ekstrak ZIP kurang lengkap), file game tidak disentuh.
+- Backup lebih aman: backup file asli tidak pernah ditimpa, penyalinan selalu
+  lewat file sementara (jadi tidak ada backup atau file game setengah jadi kalau
+  prosesnya terputus), dan "kembalikan versi asli" menolak memakai backup lama
+  kalau game-nya sudah update dari Steam.
+- `KembalikanAsli.bat` ikut mencari folder game otomatis.
+- **Baru:** pemasang berjendela `PemasangUntilThenID.exe`. Klik dua kali, klik
+  **Pasang Bahasa Indonesia**, selesai. Ada juga tombol untuk kembali ke versi
+  asli, pemeriksaan ruang disk, dan penunjuk kemajuan. Dua file `.bat` tetap ada
+  sebagai cadangan.
 
 ## v0.5 — 17 Agustus 2026
 
