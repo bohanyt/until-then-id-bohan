@@ -2,6 +2,8 @@
 # tidak ikut ter-upload tanpa sengaja.
 *.pck
 UntilThen*.pck
+# kecuali paket teks lokalisasinya (3,7 MB, tanpa file game)
+!lokalisasi-bohan/lokalisasi-bohan.pck
 *.exe.bak
 
 # sampah OS / editor

@@ -1,5 +1,3 @@
-Until Then - Patch Bahasa Indonesia
-versi=0.5.1
-ukuran_pck_hasil_patch=3492618752
-ukuran_pck_asli=3488040345
+Until Then - Lokalisasi Bahasa Indonesia
+versi=0.6
 untuk_build_steam=23785927

@@ -1,11 +1,11 @@
 # Until Then — Patch Bahasa Indonesia (fan translation)
 
-**Versi 0.5.1** · untuk build Steam `23785927`
+**Versi 0.6** · untuk build Steam `23785927`
 
 > **🇬🇧 In English —** This repository holds a free, unofficial **Indonesian
 > translation patch** for the game *Until Then* by Polychroma Games. It contains
-> only translation files and an installer; **no game files are included**, and you
-> need to own the game on Steam for the patch to do anything. Not affiliated with
+> the Indonesian text and one small loader script; **no game code, art or audio is
+> included**, your game files are never modified, and you need to own the game on Steam for the patch to do anything. Not affiliated with
 > Polychroma Games or Maximum Entertainment. The installation guide below is in
 > Indonesian, since that's who the patch is for.
 >
@@ -29,111 +29,55 @@ Dibuat oleh **Bohan** — [youtube.com/@bohanyt](https://youtube.com/@bohanyt)
 
 ## Cara pasang (Windows)
 
-Ikuti pelan-pelan, tidak perlu paham komputer.
+Tidak ada program yang perlu dijalankan. Cukup taruh filenya di folder game.
 
-1. **Tutup game Until Then** kalau sedang terbuka. Pastikan benar-benar keluar,
-   bukan cuma diminimalkan.
-2. Unduh patch-nya. Lihat bagian **Releases** di sisi kanan halaman ini, klik
-   rilis paling atas, lalu unduh file `UntilThen-Bahasa-Indonesia-v0.5.1.zip`.
-   Itu versi yang sudah diuji.
-   *(Tombol hijau **Code → Download ZIP** juga bisa, tapi itu mengambil versi
-   yang sedang dikerjakan, jadi utamakan Releases.)*
-3. **Ekstrak ZIP-nya** ke folder mana saja, misalnya Desktop.
-   Klik kanan file ZIP → *Extract All* → *Extract*.
-   ⚠️ Jangan dijalankan langsung dari dalam ZIP, harus diekstrak dulu.
-4. Buka foldernya, lalu **klik dua kali `PemasangUntilThenID.exe`**. Jendela
-   pemasang terbuka dan mencari folder game-mu sendiri.
-5. Kalau muncul layar biru bertuliskan *"Windows protected your PC"*,
-   klik **More info** → **Run anyway**. Itu muncul karena pemasang ini belum
-   punya sertifikat berbayar, bukan karena virus. (Kode sumbernya bisa dibaca di
-   folder [`src`](src) halaman ini.)
-   *Supaya layar itu tidak muncul sama sekali: sebelum mengekstrak, klik kanan
-   file ZIP → Properties → centang **Unblock** → OK, baru ekstrak.*
-6. Klik **Pasang Bahasa Indonesia**, lalu tunggu sampai muncul tulisan
-   **SELESAI**. Prosesnya menyalin file besar (sekitar 3.5 GB), jadi wajar kalau
-   butuh 2–5 menit. Jangan tutup jendelanya selama proses berjalan.
-7. Buka game → **Settings** → **Language** → pilih **Bahasa Indonesia**.
+1. **Tutup game Until Then** kalau sedang terbuka.
+2. Buka bagian **[Releases](https://github.com/bohanyt/until-then-id-bohan/releases/latest)**,
+   lalu unduh `UntilThen-Bahasa-Indonesia-v0.6.zip`.
+3. Di Steam: klik kanan **Until Then** → *Manage* → *Browse local files*.
+   Folder game-nya terbuka.
+4. Ekstrak isi ZIP ke folder itu. Hasilnya, `override.cfg` dan folder
+   `lokalisasi-bohan` ada di sebelah `UntilThen.exe`.
+5. Buka game dari Steam seperti biasa, lalu pilih **Settings → Language →
+   Bahasa Indonesia (lokalisasi by Bohan)**. Game mulai ulang sendiri.
 
-Selesai. Selamat main!
+Pilihan bahasa ada di menu utama, bukan di menu pause. Di game yang baru pertama
+kali dibuka, layar Settings muncul sendiri sebelum mulai.
 
-> **Pemasang `.exe` tidak mau jalan?** Pakai `PasangPatch.bat` di folder yang
-> sama. Hasil pemasangannya sama, hanya tampilannya jendela hitam dan tanpa
-> penunjuk kemajuan.
+**Sudah memasang v0.5 atau v0.5.1?** Langkahnya sama, langsung taruh saja.
 
-### Kalau muncul pesan error dan kamu bingung
+### Pilihannya tidak muncul?
 
-Klik **Salin catatan** di jendela pemasang (kalau memakai `.bat`: salin semua
-tulisan di layar hitam itu), lalu tanyakan ke AI chatbot mana pun dengan kalimat
-seperti ini:
-
-> Aku mau pasang patch bahasa Indonesia untuk game Until Then di Steam, tapi
-> muncul pesan ini: *(tempel pesannya di sini)*. Tolong bantu aku langkah demi
-> langkah, aku awam soal komputer.
-
-Atau laporkan lewat tab
-**[Issues](https://github.com/bohanyt/until-then-id-bohan/issues)**, sertakan
-pesan errornya.
-
-### Game-ku tidak terinstal di drive C
-
-Tidak masalah. Pemasang mencari folder game sendiri di semua library Steam,
-di drive mana pun, jadi tidak ada yang perlu kamu ubah.
-
-Kalau ternyata tidak ketemu, tunjukkan foldernya sendiri:
-
-1. Buka Steam → klik kanan **Until Then** → *Manage* → *Browse local files*.
-   Folder game terbuka.
-2. Seret file `UntilThen.exe` dari folder itu ke jendela pemasang. Bisa juga
-   lewat tombol **Pilih folder...** di pemasang.
-
-Kalau memakai `PasangPatch.bat`: salin alamat folder itu (klik alamat di bagian
-atas jendela folder, Ctrl+C), klik kanan di jendela hitam untuk menempelnya,
-lalu tekan Enter.
+Biasanya karena filenya masuk satu folder terlalu dalam. Pastikan `override.cfg`
+benar-benar di sebelah `UntilThen.exe`, bukan di dalam folder hasil ekstrak.
+Kalau masih tidak muncul, laporkan di
+**[Issues](https://github.com/bohanyt/until-then-id-bohan/issues)**.
 
 ---
 
-## Cara balikin ke English / uninstall
+## Lihat teks Inggrisnya sebentar
 
-Buka `PemasangUntilThenID.exe`, lalu klik **Kembalikan versi asli (English)**.
-Atau klik dua kali **`KembalikanAsli.bat`**; hasilnya sama.
+Tahan **F9**, atau **tombol samping mouse yang belakang**: teks di layar berubah
+jadi Inggris. Lepas, dan kembali ke Indonesia. Berlaku untuk dialog, narasi, dan
+chat cerita.
 
-Cara lain yang selalu berhasil: di Steam klik kanan **Until Then** →
+---
+
+## Cara hapus
+
+Kembalikan bahasanya di Settings, lalu hapus `override.cfg` dan folder
+`lokalisasi-bohan`. File asli game tidak pernah diubah.
+
+Kalau sebelumnya memasang v0.5 atau v0.5.1, file game-nya masih versi yang dipatch
+waktu itu. Untuk mengembalikannya: Steam → klik kanan **Until Then** →
 *Properties* → *Installed Files* → **Verify integrity of game files**.
 
-Saat memasang, file asli game otomatis dibackup jadi
-`UntilThen-ASLI-backup.pck` di folder game, jadi versi English-mu tidak hilang.
+## Cara update
 
----
+Ekstrak ZIP versi baru ke tempat yang sama dan timpa yang lama.
 
-## Cara update ke versi patch berikutnya
-
-Terjemahan ini masih terus diperbaiki bab per bab (lihat
-[CHANGELOG.md](CHANGELOG.md)). Kalau ada versi baru:
-
-1. Unduh ZIP rilis terbaru dari bagian **Releases**.
-2. Ekstrak, lalu jalankan pemasangnya seperti biasa.
-
-Tidak perlu menghapus versi lama dan tidak perlu Verify di Steam. Pemasang sudah
-tahu bedanya file game asli dan file yang sudah dipatch, dan backup file asli
-tidak pernah ditimpa. Versi yang sedang terpasang bisa dilihat di file
-`patch-info-bohan.txt` di dalam folder game.
-
-## Kalau game-nya update dari Steam
-
-Update dari Steam akan menimpa terjemahannya. Jalankan pemasangnya lagi:
-
-- Kalau pemasang langsung memasang seperti biasa, isi game-nya tidak berubah
-  dan terjemahan kembali terpasang.
-- Kalau pemasang memperingatkan bahwa **ukuran file game tidak dikenal**,
-  artinya isi game-nya berubah. Amannya jangan dilanjutkan dan tunggu patch
-  versi baru. Apa pun pilihanmu, backup file asli tidak pernah ditimpa atau
-  dihapus.
-
-Setelah game update, tombol/`.bat` "kembalikan versi asli" menolak memakai
-backup lama, karena backup itu tidak cocok lagi dengan game yang baru. Untuk
-kembali ke versi asli saat itu, pakai *Verify integrity of game files* di Steam.
-
-Patch ini dibuat dan diuji untuk build Steam **23785927**.
+Lokalisasi ini dibuat dan diuji untuk build Steam **23785927**. Kalau game-nya
+update dan ada yang aneh, hapus dulu file di atas sampai ada versi baru.
 
 ---
 
@@ -141,14 +85,13 @@ Patch ini dibuat dan diuji untuk build Steam **23785927**.
 
 | Isi | Keterangan |
 |---|---|
-| `overlay/` | File terjemahan: dialog, teks antarmuka, dan skrip kecil supaya bahasa Indonesia muncul di daftar bahasa |
-| `tools/` | [GodotPCKExplorer](https://github.com/DmitriySalnikov/GodotPCKExplorer) oleh Dmitriy Salnikov (lisensi MIT), dipakai untuk menggabungkan terjemahan ke file game **milikmu sendiri** |
-| `PemasangUntilThenID.exe` | Pemasang berjendela: memasang dan mengembalikan versi asli. Kode sumbernya di [`src/`](src) |
-| `PasangPatch.bat` | Pemasang cadangan (jendela hitam), fungsinya sama |
-| `KembalikanAsli.bat` | Pengembali versi asli cadangan |
+| `override.cfg` | File pengaturan yang dibaca sendiri oleh game-nya, isinya menunjuk ke skrip di bawah |
+| `lokalisasi-bohan/LokalisasiBohan.gd` | Skrip kecil: memuat teks, menambah pilihan bahasa, dan tombol lihat Inggris. Bisa dibaca dengan Notepad |
+| `lokalisasi-bohan/lokalisasi-bohan.pck` | Teks Indonesia: dialog, database dalam game (chat, medsos, email, berita), dan antarmuka |
 
-Tidak ada satu pun file game asli di dalam paket ini. Patch bekerja dengan
-menggabungkan file terjemahan ke file game yang **sudah ada di komputermu**.
+Kode, gambar, dan suara game tidak ikut di sini. Teks Indonesianya memakai
+susunan file yang sama dengan game-nya, dan beberapa bagian memang sama dengan
+aslinya: nama orang, tag akun, dan sebagian gaya bahasa medsos.
 
 ---
 

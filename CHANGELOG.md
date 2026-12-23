@@ -3,20 +3,22 @@
 ## Rencana ke depan
 
 Seluruh cerita sudah bisa dimainkan dalam bahasa Indonesia sejak v0.5. Yang
-dikerjakan setelah ini adalah **penghalusan bab per bab**: mengganti bagian yang
-masih terasa kaku dengan dialog yang lebih hidup, satu babak per rilis.
+dikerjakan setelah ini adalah **penghalusan lanjutan**: baris yang masih terasa
+kaku, salah ketik, dan masukan dari pemain.
 
-| Versi | Rencana isi |
-|---|---|
-| v0.6 | Penghalusan Bab 4 (mulai dari *Malam Natal Lain*) |
-| v0.7 | Penghalusan Bab 5 |
-| v0.8 | Penghalusan Bab 6–7 |
-| v0.9 | Penghalusan Bab 8–10, epilog, dan DLC Sofia |
-| v1.0 | Semua bab sudah dihaluskan, sisa teks antarmuka beres |
+**Cara update: ekstrak ZIP terbaru ke folder
+game dan timpa yang lama.**
 
-Rilis kecil di antaranya (v0.5.1 dan seterusnya) dipakai untuk perbaikan bug
-atau salah ketik. **Cara update: unduh rilis terbaru, jalankan pemasangnya
-lagi.** Tidak perlu menghapus versi lama, dan file asli game tetap aman.
+## v0.6 — 23 Desember 2026
+
+- **Bahasanya dihaluskan di semua bab**: dialog, chat, dan medsosnya dibuat lebih
+  natural, dari Bab 1 sampai epilog dan DLC Red Velvet.
+- **Cara pasang baru, tanpa program:** cukup ekstrak ke folder game. Tidak ada lagi
+  `.exe` atau `.bat`, dan file asli game tidak diubah.
+- **Baru: lihat teks Inggrisnya sebentar.** Tahan F9 atau tombol samping mouse yang
+  belakang.
+- File kode game yang dulu ikut (`Game.gd`, `Constants.gd`) dan gambar logo pembuka
+  tidak dibagikan lagi. Salam penggemarnya sekarang teks biasa di bawah logo asli.
 
 ## v0.5.1 — 7 Desember 2026
 

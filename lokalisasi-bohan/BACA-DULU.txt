@@ -1,0 +1,24 @@
+UNTIL THEN - LOKALISASI BAHASA INDONESIA by Bohan
+youtube.com/@bohanyt
+Karya penggemar, tidak resmi, gratis.
+
+PASANG
+1. Tutup game-nya.
+2. Di Steam: klik kanan Until Then - Manage - Browse local files.
+   Folder game-nya terbuka.
+3. Ekstrak isi ZIP ini ke folder itu, sampai "override.cfg" dan folder
+   "lokalisasi-bohan" ada di sebelah UntilThen.exe.
+4. Buka game dari Steam seperti biasa, lalu pilih
+   Settings - Language - Bahasa Indonesia (lokalisasi by Bohan).
+   Pilihan ini ada di menu utama, bukan di menu pause.
+
+LIHAT TEKS INGGRISNYA
+Tahan F9, atau tombol samping mouse yang belakang. Lepas = Indonesia lagi.
+Berlaku untuk dialog, narasi, dan chat cerita.
+
+HAPUS
+Ganti bahasanya dulu di Settings, lalu hapus "override.cfg" dan folder
+"lokalisasi-bohan". File asli game tidak pernah diubah.
+
+UPDATE
+Ekstrak ZIP versi baru ke tempat yang sama, timpa yang lama.
